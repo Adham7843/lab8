@@ -1,0 +1,25 @@
+{
+  "name": "lab8-express-rest-api",
+  "version": "1.0.0",
+  "description": "CSE343 Lab 8 - mini-Twitter REST API built with Express and in-memory JavaScript arrays/objects",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "express",
+    "rest-api",
+    "node",
+    "cse343"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  }
+}
